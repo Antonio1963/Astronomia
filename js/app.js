@@ -547,6 +547,7 @@ function mostraAiuto() {
         <p>${t("aiuto.scrivi", { email: `<a href="mailto:${EMAIL_SUPPORTO}?subject=${oggetto}">${EMAIL_SUPPORTO}</a>` })}</p>
         ${riquadroVersione()}
         <p class="nota">${t("aiuto.autore")} <i>Astronomia per poveri diavoli.</i></p>
+        <p class="nota">© 2026 Antonio Chitano. Tutti i diritti riservati / All rights reserved.</p>
       </section>
     </article>`;
   window.scrollTo(0, 0);
