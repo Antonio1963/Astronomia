@@ -32,6 +32,10 @@ python3 -m http.server 8000
 
 poi aprire http://localhost:8000 nel browser.
 
+## Versioni
+
+Ogni cambiamento ha numero di versione e data: si vedono nella pagina Aiuto (`VERSIONE_APP` in `js/app.js`) e l'elenco completo è in `VERSIONI.md`. Le regole sono in `CLAUDE.md`.
+
 ## Struttura
 
 - `index.html`, `css/stile.css`: pagina e aspetto.

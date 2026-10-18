@@ -364,6 +364,12 @@ function mostraLeggenda(o) {
   window.scrollTo(0, 0);
 }
 
+// ---------- Versione ----------
+
+// Numero di versione e data dell'app, mostrati nella pagina Aiuto.
+// A OGNI cambiamento: si aumenta il numero, si mette la data e si aggiunge una riga in VERSIONI.md.
+const VERSIONE_APP = { numero: "1.26", data: "18/10/2026" };
+
 // ---------- Manuale ----------
 
 // Il manuale si apre con una password. Qui c'è solo la sua impronta (SHA-256), non la password.
@@ -547,6 +553,7 @@ function mostraAiuto() {
         <p>${t("aiuto.scrivi", { email: `<a href="mailto:${EMAIL_SUPPORTO}?subject=${oggetto}">${EMAIL_SUPPORTO}</a>` })}</p>
         ${riquadroVersione()}
         <p class="nota">${t("aiuto.autore")} <i>Astronomia per poveri diavoli.</i></p>
+        <p class="nota">Cielo di Stasera ${VERSIONE_APP.numero} · ${VERSIONE_APP.data}</p>
         <p class="nota">© 2026 Antonio Chitano. Tutti i diritti riservati / All rights reserved.</p>
       </section>
     </article>`;
