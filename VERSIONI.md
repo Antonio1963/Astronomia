@@ -1,6 +1,6 @@
 # Versioni di Cielo di Stasera
 
-Ogni cambiamento dell'app ha un numero di versione e una data. La più recente è in alto. Il numero si vede anche nell'app, nella pagina Aiuto, e su GitHub ogni versione ha un'etichetta (tag) `vNUMERO`.
+Ogni cambiamento dell'app ha un numero di versione e una data. La più recente è in alto. Il numero si vede anche nell'app, nella pagina Aiuto, e accanto a ogni versione c'è il suo commit su GitHub.
 
 - **1.26** — 18/10/2026 — Numero di versione e data nella pagina Aiuto; elenco delle versioni in VERSIONI.md
 - **1.25** — 18/10/2026 — Diritti d'autore: © Antonio Chitano nella pagina Aiuto e nel README (commit 09ee307)
