@@ -1,5 +1,5 @@
 // Salva l'app sul dispositivo, così funziona anche senza rete sul campo.
-const VERSIONE = "cielo-v23";
+const VERSIONE = "cielo-v24";
 const FILE = [
   "./",
   "index.html",

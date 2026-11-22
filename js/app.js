@@ -368,7 +368,7 @@ function mostraLeggenda(o) {
 
 // Numero di versione e data dell'app, mostrati nella pagina Aiuto.
 // A OGNI cambiamento: si aumenta il numero, si mette la data e si aggiunge una riga in VERSIONI.md.
-const VERSIONE_APP = { numero: "1.26", data: "18/10/2026" };
+const VERSIONE_APP = { numero: "1.27", data: "22/11/2026" };
 
 // ---------- Manuale ----------
 
@@ -660,6 +660,27 @@ function aggiornaIntestazione() {
   $("#lingua-attiva").textContent = (LINGUA || "it").toUpperCase();
 }
 
+// ---------- Segnala un errore ----------
+
+// Il pulsante «✏ Segnala un errore» sotto ogni pagina apre la mail già pronta per l'autore,
+// con il nome della pagina, l'indirizzo, la versione dell'app, la lingua e il dispositivo.
+function mailSegnalazione() {
+  const titolo = $("#contenuto h1, #contenuto h2");
+  const pagina = (titolo ? titolo.textContent : document.title).trim().replace(/\s+/g, " ");
+  const oggetto = `[Segnalazione errore] Cielo di Stasera – ${pagina}`;
+  const corpo = [
+    t("segnala.corpo"),
+    "", "", "",
+    "----------",
+    `Pagina: ${pagina}`,
+    `Indirizzo: ${location.href}`,
+    `Versione app: ${VERSIONE_APP.numero} (${VERSIONE_APP.data})`,
+    `Lingua: ${LINGUA || "it"}`,
+    `Dispositivo: ${navigator.userAgent}`,
+  ].join("\n");
+  return `mailto:${EMAIL_SUPPORTO}?subject=${encodeURIComponent(oggetto)}&body=${encodeURIComponent(corpo)}`;
+}
+
 // ---------- Navigazione ----------
 
 function instrada() {
@@ -668,6 +689,7 @@ function instrada() {
   document.querySelectorAll(".schede-nav a").forEach((a) =>
     a.classList.toggle("attivo", a.getAttribute("href") === `#${pagina === "scheda" || pagina === "trova" || pagina === "sistema-solare" ? "schede" : pagina === "capitolo" ? "manuale" : pagina === "strumento" ? "strumenti" : pagina === "lingua" || pagina === "benvenuto" ? "aiuto" : pagina || "stasera"}`)
   );
+  $(".segnala-riga").hidden = !LINGUA || pagina === "lingua" || pagina === "benvenuto";
   if (!LINGUA || pagina === "lingua") mostraLingua();
   else if (pagina === "benvenuto") mostraBenvenuto();
   else if (appBloccata() && pagina !== "aiuto") mostraSblocco();
@@ -703,6 +725,8 @@ window.addEventListener("DOMContentLoaded", async () => {
   $("#modo-notte").addEventListener("click", () =>
     impostaModoNotte(!document.documentElement.classList.contains("notte"))
   );
+  // La mail si prepara al momento del tocco, così contiene sempre la pagina che si sta guardando.
+  $("#segnala").addEventListener("click", (e) => (e.currentTarget.href = mailSegnalazione()));
   instrada();
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     navigator.serviceWorker.register("sw.js").catch(() => {});

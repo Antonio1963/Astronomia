@@ -2,6 +2,7 @@
 
 Ogni cambiamento dell'app ha un numero di versione e una data. La più recente è in alto. Il numero si vede anche nell'app, nella pagina Aiuto, e accanto a ogni versione c'è il suo commit su GitHub.
 
+- **1.27** — 22/11/2026 — Pulsante «✏ Segnala un errore» sotto ogni pagina: apre la mail già pronta con pagina, versione e lingua (15 lingue)
 - **1.26** — 18/10/2026 — Numero di versione e data nella pagina Aiuto; elenco delle versioni in VERSIONI.md
 - **1.25** — 18/10/2026 — Diritti d'autore: © Antonio Chitano nella pagina Aiuto e nel README (commit 09ee307)
 - **1.24** — 16/10/2026 — Lingue: traduzioni complete in 14 lingue oltre all'italiano (commit f939184)

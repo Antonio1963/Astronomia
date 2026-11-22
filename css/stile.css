@@ -187,6 +187,13 @@ main { max-width: 760px; margin: 0 auto; padding: 16px; }
 label { display: block; margin: 16px 0 6px; }
 select { width: 100%; }
 
+.segnala-riga { max-width: 760px; margin: 8px auto 16px; padding: 0 16px; text-align: center; }
+.segnala {
+  display: inline-block; padding: 10px 16px; border-radius: 10px;
+  border: 1px solid var(--bordo); color: var(--testo-tenue); text-decoration: none; font-size: .9rem;
+}
+.segnala:hover, .segnala:focus-visible { color: var(--accento); border-color: var(--accento); }
+
 .schede-nav {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 2;
   display: flex; justify-content: center; gap: 8px;
