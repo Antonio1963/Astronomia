@@ -298,6 +298,8 @@
   "segnala.pulsante": "✏ Informar de un error",
   "segnala.titolo": "Escribe al autor si encuentras un error en esta página",
   "segnala.corpo": "¡Hola! He encontrado un error en esta página. Esto es lo que está mal (y, si lo sé, cómo debería ser):",
+  "segnala.allega": "📎 Si quieres, adjunta a este correo una captura de pantalla o una foto del error: ayuda mucho a encontrarlo.",
+  "segnala.nota": "📎 En el correo puedes adjuntar capturas de pantalla o fotos del error.",
   "aiuto.scrivi": "Para preguntas, problemas o sugerencias, escribe a {email}.",
   "aiuto.autore": "Cielo di Stasera, de Antonio Chitano.",
   "Da dove osservi?": "¿Desde dónde observas?",

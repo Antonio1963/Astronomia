@@ -298,6 +298,8 @@
   "segnala.pulsante": "✏ Fehler melden",
   "segnala.titolo": "Schreib dem Autor, wenn du auf dieser Seite einen Fehler findest",
   "segnala.corpo": "Hallo! Ich habe auf dieser Seite einen Fehler gefunden. Das ist falsch (und, falls ich es weiß, so sollte es richtig sein):",
+  "segnala.allega": "📎 Wenn du möchtest, häng an diese Mail einen Screenshot oder ein Foto des Fehlers an: Das hilft sehr, ihn zu finden.",
+  "segnala.nota": "📎 An die Mail kannst du Screenshots oder Fotos des Fehlers anhängen.",
   "aiuto.scrivi": "Für Fragen, Probleme oder Vorschläge schreib an {email}.",
   "aiuto.autore": "Cielo di Stasera, von Antonio Chitano.",
   "Da dove osservi?": "Von wo beobachtest du?",

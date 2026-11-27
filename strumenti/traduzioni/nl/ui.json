@@ -298,6 +298,8 @@
   "segnala.pulsante": "✏ Een fout melden",
   "segnala.titolo": "Schrijf de auteur als je een fout op deze pagina vindt",
   "segnala.corpo": "Hallo! Ik heb een fout op deze pagina gevonden. Dit klopt niet (en, als ik het weet, zo zou het moeten zijn):",
+  "segnala.allega": "📎 Voeg als je wilt een screenshot of foto van de fout toe aan deze e-mail: dat helpt echt om hem te vinden.",
+  "segnala.nota": "📎 Je kunt screenshots of foto's van de fout aan de e-mail toevoegen.",
   "aiuto.scrivi": "Voor vragen, problemen of suggesties schrijf je naar {email}.",
   "aiuto.autore": "Cielo di Stasera, door Antonio Chitano.",
   "Da dove osservi?": "Waar kijk je vandaan?",

@@ -298,6 +298,8 @@
   "segnala.pulsante": "✏ 誤りを報告",
   "segnala.titolo": "このページで誤りを見つけたら作者にお知らせください",
   "segnala.corpo": "こんにちは。このページで誤りを見つけました。間違っている箇所は次のとおりです（わかれば正しい内容も）：",
+  "segnala.allega": "📎 よろしければ、このメールに誤りのスクリーンショットや写真を添付してください。場所を見つけるのにとても役立ちます。",
+  "segnala.nota": "📎 メールに誤りのスクリーンショットや写真を添付できます。",
   "aiuto.scrivi": "ご質問、不具合、ご提案は {email} までお送りください。",
   "aiuto.autore": "Cielo di Stasera、作者 Antonio Chitano。",
   "Da dove osservi?": "どこから観察しますか？",

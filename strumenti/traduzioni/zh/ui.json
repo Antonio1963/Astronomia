@@ -298,6 +298,8 @@
   "segnala.pulsante": "✏ 报告错误",
   "segnala.titolo": "如果在本页发现错误，请写信告诉作者",
   "segnala.corpo": "您好！我在本页发现了一个错误。错误之处是（如果我知道的话，正确的应该是）：",
+  "segnala.allega": "📎 如果愿意，请在这封邮件中附上错误的截图或照片：这对找到错误很有帮助。",
+  "segnala.nota": "📎 可以在邮件中附上错误的截图或照片。",
   "aiuto.scrivi": "如有问题、故障或建议，请写信至 {email}。",
   "aiuto.autore": "Cielo di Stasera，作者 Antonio Chitano。",
   "Da dove osservi?": "你在哪里观测？",

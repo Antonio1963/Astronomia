@@ -368,7 +368,7 @@ function mostraLeggenda(o) {
 
 // Numero di versione e data dell'app, mostrati nella pagina Aiuto.
 // A OGNI cambiamento: si aumenta il numero, si mette la data e si aggiunge una riga in VERSIONI.md.
-const VERSIONE_APP = { numero: "1.27", data: "22/11/2026" };
+const VERSIONE_APP = { numero: "1.28", data: "27/11/2026" };
 
 // ---------- Manuale ----------
 
@@ -671,6 +671,8 @@ function mailSegnalazione() {
   const corpo = [
     t("segnala.corpo"),
     "", "", "",
+    t("segnala.allega"),
+    "",
     "----------",
     `Pagina: ${pagina}`,
     `Indirizzo: ${location.href}`,

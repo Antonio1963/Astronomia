@@ -298,6 +298,8 @@
   "segnala.pulsante": "✏ Ilmoita virheestä",
   "segnala.titolo": "Kirjoita tekijälle, jos löydät virheen tältä sivulta",
   "segnala.corpo": "Hei! Löysin virheen tältä sivulta. Tämä on väärin (ja, jos tiedän, näin sen pitäisi olla):",
+  "segnala.allega": "📎 Voit halutessasi liittää tähän viestiin kuvakaappauksen tai valokuvan virheestä: se auttaa paljon löytämään sen.",
+  "segnala.nota": "📎 Voit liittää viestiin kuvakaappauksia tai valokuvia virheestä.",
   "aiuto.scrivi": "Kysymykset, ongelmat ja ehdotukset: kirjoita osoitteeseen {email}.",
   "aiuto.autore": "Cielo di Stasera, tekijä Antonio Chitano.",
   "Da dove osservi?": "Mistä havaitset?",

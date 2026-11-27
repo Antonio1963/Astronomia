@@ -298,6 +298,8 @@
   "segnala.pulsante": "✏ Meld fra om en feil",
   "segnala.titolo": "Skriv til forfatteren hvis du finner en feil på denne siden",
   "segnala.corpo": "Hei! Jeg har funnet en feil på denne siden. Dette er feil (og, hvis jeg vet det, slik burde det være):",
+  "segnala.allega": "📎 Hvis du vil, legg ved et skjermbilde eller et bilde av feilen i denne e-posten: det hjelper mye med å finne den.",
+  "segnala.nota": "📎 Du kan legge ved skjermbilder eller bilder av feilen i e-posten.",
   "aiuto.scrivi": "Har du spørsmål, problemer eller forslag, skriv til {email}.",
   "aiuto.autore": "Cielo di Stasera, av Antonio Chitano.",
   "Da dove osservi?": "Hvor observerer du fra?",

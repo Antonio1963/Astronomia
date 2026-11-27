@@ -298,6 +298,8 @@
   "segnala.pulsante": "✏ Rapportera ett fel",
   "segnala.titolo": "Skriv till författaren om du hittar ett fel på den här sidan",
   "segnala.corpo": "Hej! Jag har hittat ett fel på den här sidan. Det här är fel (och, om jag vet, så borde det vara):",
+  "segnala.allega": "📎 Om du vill, bifoga en skärmbild eller ett foto av felet i det här mejlet: det hjälper mycket att hitta det.",
+  "segnala.nota": "📎 Du kan bifoga skärmbilder eller foton av felet i mejlet.",
   "aiuto.scrivi": "Skriv till {email} om du har frågor, problem eller förslag.",
   "aiuto.autore": "Cielo di Stasera, av Antonio Chitano.",
   "Da dove osservi?": "Varifrån observerar du?",
