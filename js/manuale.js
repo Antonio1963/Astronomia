@@ -51,5 +51,10 @@ const CAPITOLI = [
   {
     "numero": 13,
     "titolo": "L'esplorazione umana: il programma Apollo"
+  },
+  {
+    "numero": 14,
+    "titolo": "Gli strumenti dell'astrofilo, dal più semplice al più moderno",
+    "appendice": true
   }
 ];

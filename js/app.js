@@ -368,7 +368,7 @@ function mostraLeggenda(o) {
 
 // Numero di versione e data dell'app, mostrati nella pagina Aiuto.
 // A OGNI cambiamento: si aumenta il numero, si mette la data e si aggiunge una riga in VERSIONI.md.
-const VERSIONE_APP = { numero: "1.28", data: "27/11/2026" };
+const VERSIONE_APP = { numero: "1.29", data: "08/12/2026" };
 
 // ---------- Manuale ----------
 
@@ -413,6 +413,11 @@ function notaSoloItaliano() {
   return (LINGUA || "it") === "it" ? "" : `<p class="nota">🇮🇹 ${t("manuale.solo.italiano")}</p>`;
 }
 
+// "Capitolo 11" oppure "Appendice" per le appendici in fondo al manuale.
+function etichettaCapitolo(c) {
+  return c.appendice ? t("Appendice") : t("Capitolo n", { n: c.numero });
+}
+
 function mostraManuale() {
   $("#contenuto").innerHTML = `
     <section>
@@ -421,7 +426,7 @@ function mostraManuale() {
       ${notaSoloItaliano()}
       <ol class="elenco elenco-capitoli">
         ${CAPITOLI.map((c) => `<li><a class="riga" href="#capitolo/${c.numero}">
-          <span class="riga-testo"><span class="riga-dove">${t("Capitolo n", { n: c.numero })}</span>
+          <span class="riga-testo"><span class="riga-dove">${etichettaCapitolo(c)}</span>
           <span class="riga-nome">${esc(c.titolo)}</span></span></a></li>`).join("")}
       </ol>
     </section>`;
@@ -446,8 +451,8 @@ async function mostraCapitolo(numero) {
       <a class="indietro" href="#manuale">‹ ${t("Tutti i capitoli")}</a>
       ${testo}
       <nav class="capitolo-nav">
-        ${prec ? `<a href="#capitolo/${prec.numero}">‹ ${t("Capitolo n", { n: prec.numero })}</a>` : "<span></span>"}
-        ${succ ? `<a href="#capitolo/${succ.numero}">${t("Capitolo n", { n: succ.numero })} ›</a>` : ""}
+        ${prec ? `<a href="#capitolo/${prec.numero}">‹ ${etichettaCapitolo(prec)}</a>` : "<span></span>"}
+        ${succ ? `<a href="#capitolo/${succ.numero}">${etichettaCapitolo(succ)} ›</a>` : ""}
       </nav>
     </article>`;
   window.scrollTo(0, 0);
