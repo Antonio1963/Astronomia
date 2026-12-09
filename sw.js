@@ -1,5 +1,5 @@
 // Salva l'app sul dispositivo, così funziona anche senza rete sul campo.
-const VERSIONE = "cielo-v21";
+const VERSIONE = "cielo-v28";
 const FILE = [
   "./",
   "index.html",
@@ -34,6 +34,7 @@ const FILE = [
   "manuale/11.html",
   "manuale/12.html",
   "manuale/13.html",
+  "manuale/14.html",
   "manuale/cap01-grande-carro-stella-polare.png",
   "manuale/cap01-stagione-autunno.png",
   "manuale/cap01-stagione-estate.png",

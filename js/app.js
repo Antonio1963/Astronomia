@@ -364,6 +364,12 @@ function mostraLeggenda(o) {
   window.scrollTo(0, 0);
 }
 
+// ---------- Versione ----------
+
+// Numero di versione e data dell'app, mostrati nella pagina Aiuto.
+// A OGNI cambiamento: si aumenta il numero, si mette la data e si aggiunge una riga in VERSIONI.md.
+const VERSIONE_APP = { numero: "1.31", data: "09/12/2026" };
+
 // ---------- Manuale ----------
 
 // Il manuale si apre con una password. Qui c'è solo la sua impronta (SHA-256), non la password.
@@ -407,6 +413,11 @@ function notaSoloItaliano() {
   return (LINGUA || "it") === "it" ? "" : `<p class="nota">🇮🇹 ${t("manuale.solo.italiano")}</p>`;
 }
 
+// "Capitolo 11" oppure "Appendice" per le appendici in fondo al manuale.
+function etichettaCapitolo(c) {
+  return c.appendice ? t("Appendice") : t("Capitolo n", { n: c.numero });
+}
+
 function mostraManuale() {
   $("#contenuto").innerHTML = `
     <section>
@@ -415,7 +426,7 @@ function mostraManuale() {
       ${notaSoloItaliano()}
       <ol class="elenco elenco-capitoli">
         ${CAPITOLI.map((c) => `<li><a class="riga" href="#capitolo/${c.numero}">
-          <span class="riga-testo"><span class="riga-dove">${t("Capitolo n", { n: c.numero })}</span>
+          <span class="riga-testo"><span class="riga-dove">${etichettaCapitolo(c)}</span>
           <span class="riga-nome">${esc(c.titolo)}</span></span></a></li>`).join("")}
       </ol>
     </section>`;
@@ -440,8 +451,8 @@ async function mostraCapitolo(numero) {
       <a class="indietro" href="#manuale">‹ ${t("Tutti i capitoli")}</a>
       ${testo}
       <nav class="capitolo-nav">
-        ${prec ? `<a href="#capitolo/${prec.numero}">‹ ${t("Capitolo n", { n: prec.numero })}</a>` : "<span></span>"}
-        ${succ ? `<a href="#capitolo/${succ.numero}">${t("Capitolo n", { n: succ.numero })} ›</a>` : ""}
+        ${prec ? `<a href="#capitolo/${prec.numero}">‹ ${etichettaCapitolo(prec)}</a>` : "<span></span>"}
+        ${succ ? `<a href="#capitolo/${succ.numero}">${etichettaCapitolo(succ)} ›</a>` : ""}
       </nav>
     </article>`;
   window.scrollTo(0, 0);
@@ -547,6 +558,8 @@ function mostraAiuto() {
         <p>${t("aiuto.scrivi", { email: `<a href="mailto:${EMAIL_SUPPORTO}?subject=${oggetto}">${EMAIL_SUPPORTO}</a>` })}</p>
         ${riquadroVersione()}
         <p class="nota">${t("aiuto.autore")} <i>Astronomia per poveri diavoli.</i></p>
+        <p class="nota">Cielo di Stasera ${VERSIONE_APP.numero} · ${VERSIONE_APP.data}</p>
+        <p class="nota">© 2026 Antonio Chitano. Tutti i diritti riservati / All rights reserved.</p>
       </section>
     </article>`;
   window.scrollTo(0, 0);
@@ -652,6 +665,29 @@ function aggiornaIntestazione() {
   $("#lingua-attiva").textContent = (LINGUA || "it").toUpperCase();
 }
 
+// ---------- Segnala un errore ----------
+
+// Il pulsante «✏ Segnala un errore» sotto ogni pagina apre la mail già pronta per l'autore,
+// con il nome della pagina, l'indirizzo, la versione dell'app, la lingua e il dispositivo.
+function mailSegnalazione() {
+  const titolo = $("#contenuto h1, #contenuto h2");
+  const pagina = (titolo ? titolo.textContent : document.title).trim().replace(/\s+/g, " ");
+  const oggetto = `[Segnalazione errore] Cielo di Stasera – ${pagina}`;
+  const corpo = [
+    t("segnala.corpo"),
+    "", "", "",
+    t("segnala.allega"),
+    "",
+    "----------",
+    `Pagina: ${pagina}`,
+    `Indirizzo: ${location.href}`,
+    `Versione app: ${VERSIONE_APP.numero} (${VERSIONE_APP.data})`,
+    `Lingua: ${LINGUA || "it"}`,
+    `Dispositivo: ${navigator.userAgent}`,
+  ].join("\n");
+  return `mailto:${EMAIL_SUPPORTO}?subject=${encodeURIComponent(oggetto)}&body=${encodeURIComponent(corpo)}`;
+}
+
 // ---------- Navigazione ----------
 
 function instrada() {
@@ -660,6 +696,7 @@ function instrada() {
   document.querySelectorAll(".schede-nav a").forEach((a) =>
     a.classList.toggle("attivo", a.getAttribute("href") === `#${pagina === "scheda" || pagina === "trova" || pagina === "sistema-solare" ? "schede" : pagina === "capitolo" ? "manuale" : pagina === "strumento" ? "strumenti" : pagina === "lingua" || pagina === "benvenuto" ? "aiuto" : pagina || "stasera"}`)
   );
+  $(".segnala-riga").hidden = !LINGUA || pagina === "lingua" || pagina === "benvenuto";
   if (!LINGUA || pagina === "lingua") mostraLingua();
   else if (pagina === "benvenuto") mostraBenvenuto();
   else if (appBloccata() && pagina !== "aiuto") mostraSblocco();
@@ -695,6 +732,8 @@ window.addEventListener("DOMContentLoaded", async () => {
   $("#modo-notte").addEventListener("click", () =>
     impostaModoNotte(!document.documentElement.classList.contains("notte"))
   );
+  // La mail si prepara al momento del tocco, così contiene sempre la pagina che si sta guardando.
+  $("#segnala").addEventListener("click", (e) => (e.currentTarget.href = mailSegnalazione()));
   instrada();
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     navigator.serviceWorker.register("sw.js").catch(() => {});
