@@ -2,7 +2,8 @@
 
 Ogni cambiamento dell'app ha un numero di versione e una data. La più recente è in alto. Il numero si vede anche nell'app, nella pagina Aiuto, e accanto a ogni versione c'è il suo commit su GitHub.
 
-- **1.30** — 09/12/2026 — Appendice strumenti 1.1: aggiunti i consigli del video «Il tuo primo telescopio» (primo telescopio con circa 300 €, rifrattore o newtoniano, montatura adatta al tubo, motore in ascensione retta, ingrandimento massimo utile, autoscatto per le foto col telefono)
+- **1.31** — 09/12/2026 — Appendice strumenti 1.2: consigli di altri cinque video sulla scelta del telescopio (quattro domande prima di comprare, errori da evitare, oculari che servono, cercatore da sostituire, filtri solari in dotazione, collimazione, newtoniani economici e fotografia)
+- **1.30** — 09/12/2026 — (commit 466b773) Appendice strumenti 1.1: aggiunti i consigli del video «Il tuo primo telescopio» (primo telescopio con circa 300 €, rifrattore o newtoniano, montatura adatta al tubo, motore in ascensione retta, ingrandimento massimo utile, autoscatto per le foto col telefono)
 - **1.29** — 08/12/2026 — Manuale: nuova Appendice «Gli strumenti dell'astrofilo, dal più semplice al più moderno» (commit c6f551d; sezioni A-V: occhio nudo, torcia rossa, planisfero, app, binocolo, telescopi, montature, oculari, filtri, Sole, telefono, reflex e mirrorless, pellicola, inseguitori, anelli T2, camere astronomiche, smart telescope, strumenti di misura)
 - **1.28** — 27/11/2026 — Segnala un errore: invito ad allegare screenshot o foto alla mail (15 lingue)
 - **1.27** — 22/11/2026 — Pulsante «✏ Segnala un errore» sotto ogni pagina: apre la mail già pronta con pagina, versione e lingua (15 lingue)
