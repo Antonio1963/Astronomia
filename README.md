@@ -32,6 +32,10 @@ python3 -m http.server 8000
 
 poi aprire http://localhost:8000 nel browser.
 
+## Versioni
+
+Ogni cambiamento ha numero di versione e data: si vedono nella pagina Aiuto (`VERSIONE_APP` in `js/app.js`) e l'elenco completo è in `VERSIONI.md`. Le regole sono in `CLAUDE.md`.
+
 ## Struttura
 
 - `index.html`, `css/stile.css`: pagina e aspetto.
@@ -67,3 +71,9 @@ Le mappe del cielo in `images/` sono generate con `strumenti/genera_mappe.py` da
 Le foto in `images/foto/` (Luna, pianeti e alcuni oggetti del profondo cielo) sono di NASA, ESA, NOIRLab e altri autori: per ognuna, autore, licenza e fonte sono indicati sotto la foto nella scheda e nella costante `FOTO` di `js/oggetti.js`.
 
 I calcoli astronomici usano [Astronomy Engine](https://github.com/cosinekitty/astronomy) di Don Cross, con licenza MIT (`vendor/astronomy.min.js`).
+
+## Diritti d'autore
+
+© 2026 Antonio Chitano. Tutti i diritti riservati.
+
+Testi, manuale, schede e codice di Cielo di Stasera sono opere dell'autore, protette dalla legge sul diritto d'autore (L. 633/1941). Non è permesso copiarli, modificarli, ripubblicarli o venderli, in tutto o in parte, senza il permesso scritto dell'autore. Restano dei rispettivi autori, con le loro licenze, le foto, le mappe e le librerie indicate nei Crediti.

@@ -22,7 +22,7 @@ const LINGUE = [
 ];
 
 // Cambia a ogni pubblicazione con traduzioni nuove, per non prendere dal browser un file vecchio.
-const VERSIONE_LINGUE = "1";
+const VERSIONE_LINGUE = "3";
 
 const TRADUZIONI = {};
 
